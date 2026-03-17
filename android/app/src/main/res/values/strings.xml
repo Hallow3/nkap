@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">nkap-app</string>
+    <string name="title_activity_main">nkap-app</string>
+    <string name="package_name">com.nkap.app</string>
+    <string name="custom_url_scheme">com.nkap.app</string>
+</resources>
